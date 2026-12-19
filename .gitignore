@@ -1,0 +1,12 @@
+# Original dataset (already hosted at https://github.com/SaiSriSatvic2005/FYP-DataSet)
+FYP-DataSet/
+
+# Keep only the manifest CSV from the non-white augmented folder (8.54 GB of videos kept local)
+isl_argumented/*
+!isl_argumented/augmentation_manifest.csv
+
+# Python / OS / temp artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
